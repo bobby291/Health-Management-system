@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surry Hills Hospital</title>
+    <link rel="stylesheet" href="/styles/home.css">
+</head>
+<body>
+    
+    <!-- Header -->
+
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon"></div>
+            <span class="logo-text">Surry Hills Hospital</span>
+        </div>
+
+        <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+    
+
+        <nav class="nav">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li class="dropdown">
+                    <a href="#">Services </a>
+                    <div class="dropdown-content">
+                        <a href="#">General Surgery</a>
+                        <a href="#">Cosmetic Medicine</a>
+                        <a href="#">Hair Transplants</a>  
+                    </div>
+                </li>
+                <li><a href="#">Patient Information</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </nav>  
+    </header>
+
+    <!-- Hero Section -->
+     <section class="hero">
+        <h1>Welcome to Surry <br> Hills Day Hospital</h1>
+     </section>
+
+    <!-- About Section -->
+    <header class="about-header">
+        <h1>Surry Hills Surgery</h1>
+        <a href="#" class="book-appointment">Book an Appointment</a>
+    </header>
+
+    <section class="about-section">
+        <div class="about-image">
+            <img src="img/nurse.jpg" alt="">
+        </div>
+        <div class="about-content">
+            <h2>About Surry Hills Hospital</h2>
+            <p>Our nurses and reception staff at our Surry Hills Hospital perform their duties with the utmost care, integrity and dedication. They will be more than happy to assit you with any enquiries you may have about our services. CLick the link below to find more aboutt our surgery day.</p>
+            <a href="#" class="learn-more">Learn More</a>
+        </div>
+
+    </section>
+
+        <!-- SERVICES -->
+        <section id="services" class="section services container">
+            <h2>Our Services</h2>
+            <p class="muted">We offer a broad range of surgical specialities, including general surgery and cosmetic medicine.</p>
+      
+            <div class="cards-grid">
+              <article class="card">
+                <img src="images/service1.jpg" alt="">
+                <h3>General Surgery</h3>
+                <p>Minor general surgical procedures performed by experienced specialists.</p>
+              </article>
+      
+              <article class="card">
+                <img src="images/service2.jpg" alt="">
+                <h3>Cosmetic Medicine</h3>
+                <p>Cosmetic treatments and procedures provided in a safe day-surgery setting.</p>
+              </article>
+      
+              <article class="card">
+                <img src="images/service3.jpg" alt="">
+                <h3>Hair Transplants</h3>
+                <p>Specialist procedures for hair restoration.</p>
+              </article>
+      
+              <article class="card">
+                <img src="images/service4.jpg" alt="">
+                <h3>Patient Information</h3>
+                <p>Read guidance on prior to admission, day of surgery and after discharge.</p>
+              </article>
+            </div>
+          </section>
+
+          <!-- PATIENT INFO -->
+    <section id="patient-info" class="section container">
+        <h2>Patient Information</h2>
+        <ul class="patient-list">
+          <li>Prior to admission — instructions and checklist</li>
+          <li>Day of surgery — what to expect</li>
+          <li>After surgery & discharge — recovery guidance</li>
+        </ul>
+        <a class="learn-more" href="#contact">Contact us for more info</a>
+      </section>
+
+      <!-- CONTACT -->
+
+    <section id="contact" class="section contact container">
+        <div class="grid contact-grid">
+          <div>
+            <h2>Contact Us</h2>
+            <p><strong>Surry Hills Day Hospital</strong><br>
+               Level 1, 573 Crown St, Surry Hills NSW 2010</p>
+            <p>Phone: <a href="tel:+61293104100">02-9310 4100</a><br>
+               Email: <a href="mailto:dayhospital@shfmc.com.au">dayhospital@shfmc.com.au</a></p>
+            <p><a class="learn-more" href="https://www.google.com/maps/search/Level+1,+573+Crown+St,+Surry+Hills+NSW+2010" target="_blank" rel="noopener">Get directions</a></p>
+          </div>
+  
+          <div>
+            <h3>Opening Hours</h3>
+            <table class="hours">
+              <tbody>
+                <tr><td>Monday</td><td>7:00 am – 5:00 pm</td></tr>
+                <tr><td>Tuesday</td><td>7:00 am – 5:00 pm</td></tr>
+                <tr><td>Wednesday</td><td>7:00 am – 5:00 pm</td></tr>
+                <tr><td>Thursday</td><td>7:00 am – 5:00 pm</td></tr>
+                <tr><td>Friday</td><td>7:00 am – 5:00 pm</td></tr>
+                <tr><td>Saturday</td><td>Closed</td></tr>
+                <tr><td>Sunday</td><td>Closed</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <form id="contact-form" class="contact-form" onsubmit="return false;">
+            <h3>Send a quick message</h3>
+            <label>
+              Name <input type="text" name="name" required>
+            </label>
+            <label>
+              Email <input type="email" name="email" required>
+            </label>
+            <label>
+              Message <textarea name="message" rows="4" required></textarea>
+            </label>
+            <div class="form-actions">
+              <button class="btn primary" type="submit" id="send-btn">Send</button>
+            </div>
+        </form>
+    </section>
+
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+          <small>© Surry Hills Day Hospital — Demo UI</small>
+          <nav class="footer-nav">
+            <a href="#">Privacy</a>
+            <a href="#">Disclaimer</a>
+          </nav>
+        </div>
+    </footer>
+    
+    
+  
+</body>
+</html>
